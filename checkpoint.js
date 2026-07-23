@@ -30,15 +30,15 @@ function binary(decimal) {
 
 const REGEXP = /\b\d{2}:\d{2}\b/g;
 
-
 function shiftToLeft(x, y) {
-  return x * Math.pow(2, y);
+  return x * (2 ** y);
 }
 
 function matchHouses(step) {
   if (step === 0) {
     return 0;
   }
+  
 
   return 6 + (step - 1) * 5;
 }
